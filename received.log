@@ -1,4 +1,3 @@
-2026-11-03 00:31	got=504	in_pool=128	source=185033	scanned=104653	full=yes	pool=162	issued=50287	run=609
 2026-11-03 01:22	got=524	in_pool=139	source=185027	scanned=104820	full=yes	pool=178	issued=50305	run=610
 2026-11-03 02:13	got=541	in_pool=142	source=185022	scanned=104851	full=yes	pool=167	issued=50327	run=611
 2026-11-03 03:04	got=538	in_pool=142	source=185096	scanned=105116	full=yes	pool=167	issued=50351	run=612
@@ -368,3 +367,4 @@
 2026-12-07 19:45	got=551	in_pool=140	source=167438	scanned=88494	full=yes	pool=216	issued=71418	run=977
 2026-12-07 20:36	got=539	in_pool=150	source=167374	scanned=88398	full=yes	pool=221	issued=71454	run=978
 2026-12-07 22:17	got=526	in_pool=150	source=167278	scanned=88338	full=yes	pool=210	issued=71512	run=980
+2026-12-07 23:09	got=555	in_pool=167	source=167313	scanned=88345	full=yes	pool=218	issued=71540	run=981
